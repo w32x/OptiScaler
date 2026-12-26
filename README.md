@@ -88,6 +88,6 @@ OptiScaler/
 
 OptiScaler Client is a native Windows 11 manager for OptiScaler in Rust and egui: it finds installed games (Steam, Epic, GOG, EA, Ubisoft, Battle.net, Heroic, Xbox and Lutris), downloads official OptiScaler releases and its components (Fakenvapi, DLSSG to FSR3, FSR 4, OptiPatcher, DLSS Enabler), installs, updates or removes them and keeps a backup of the original DLLs before touching any file. No Electron and no web runtime. See the Portuguese sections above for the full details.
 
-<p align="center">Feito por <a href="https://github.com/w32x">@w32x</a> · outros apps: <a href="https://github.com/w32x/ThermalStrike">ThermalStrike</a> · <a href="https://github.com/w32x/ByteClean">ByteClean</a> · <a href="https://github.com/w32x/OptiScaler">OptiScaler</a> · <a href="https://github.com/w32x/WinBoot">WinBoot</a></p>
+<p align="center">Feito por <a href="https://github.com/w32x">@w32x</a> · outros apps: <a href="https://github.com/w32x/ThermalStrike">ThermalStrike</a> · <a href="https://github.com/w32x/ByteClean">ByteClean</a> · <a href="https://github.com/w32x/OptiScaler">OptiScaler</a> · <a href="https://github.com/w32x/WinBoot">WinBoot</a> · <a href="https://w32x.github.io/">site</a></p>
 
 <p align="center">Se este app te poupou tempo, deixa uma estrela no repositório: <a href="https://github.com/w32x/OptiScaler/stargazers">github.com/w32x/OptiScaler</a>.</p>
