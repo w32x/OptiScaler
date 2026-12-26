@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/optiscaler.png" width="112" alt="Ícone do OptiScaler">
+  <img src="assets/optiscaler-256.png" width="112" alt="Ícone do OptiScaler">
 </p>
 
 <h1 align="center">OptiScaler</h1>
@@ -67,7 +67,7 @@ OptiScaler/
 ├─ assets/
 │  ├─ icons/            ícones das telas
 │  ├─ OptiScaler.ini    INI modelo copiado na instalação
-│  ├─ optiscaler.png    imagem deste README
+│  ├─ optiscaler-256.png    imagem deste README
 │  └─ icon.ico          ícone do exe
 ├─ src/
 │  ├─ app.rs            telas, lista de jogos e detalhe
