@@ -1,0 +1,55 @@
+# idioma: TOML, arquivo: Cargo.toml, alvo: Rust egui/eframe 0.36.2 / Windows 11 x64
+[package]
+name = "optiscaler"
+version = "1.0.0"
+edition = "2021"
+description = "OptiScaler Client em Rust/egui, interface do padrao VOIDCHAIN"
+license = "GPL-3.0-or-later"
+publish = false
+
+[lib]
+name = "optiscaler"
+path = "src/lib.rs"
+
+[[bin]]
+name = "OptiScaler"
+path = "src/main.rs"
+
+[dependencies]
+egui = "0.36.2"
+eframe = { version = "0.36.2", default-features = false, features = ["glow", "default_fonts", "accesskit", "links"] }
+egui_extras = { version = "0.36.2", default-features = false, features = ["svg"] }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp"] }
+regex = "1"
+rfd = { version = "0.18", default-features = false }
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "rustls-tls", "json", "gzip"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sevenz-rust = "0.6.1"
+sha2 = "0.10"
+zip = "2"
+
+[build-dependencies]
+embed-resource = "3"
+
+[target.'cfg(windows)'.dependencies]
+raw-window-handle = "0.6"
+windows-sys = { version = "0.61", features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Dwm",
+    "Win32_Graphics_Gdi",
+    "Win32_UI_Controls",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+[profile.release]
+lto = false
+codegen-units = 16
+strip = true
+panic = "abort"
+
+[profile.dev.package."*"]
+opt-level = 2
+
+[workspace]
